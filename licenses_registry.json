@@ -2,6 +2,36 @@
   {
     "version": "1.0",
     "payload": {
+      "license_id": "LIC-20261207020934-MYZK",
+      "product": "AVRoad 2026 (TDT 9.1)",
+      "software_code": "AVROAD_TDT91",
+      "customer_name": "GAMING-PC",
+      "company": "Cá nhân",
+      "machine_name": "PC",
+      "phone": "",
+      "hwid": "AV-8D1D-CC31-62DD-9712",
+      "hardware_id": "AV-8D1D-CC31-62DD-9712",
+      "modules": [
+        "ALL"
+      ],
+      "license_type": "Permanent",
+      "issued_date": "2026-12-07T02:09:34.162Z",
+      "valid_from": "2026-12-07T02:09:34.162Z",
+      "expiry_date": "9999-12-31",
+      "update_expiry_date": "9999-12-31",
+      "expiry": "PERPETUAL",
+      "is_permanent": true,
+      "max_cad_version": "ALL",
+      "notes": "Full License Perpetual",
+      "status": "active"
+    },
+    "signature": "OFGMu8+ngpnClnXypgqjHOwJa0aC1932tlNI353JZPYW7EVor+0BW9j6wOK42+66U2i41+4E/iZ3zkQfvWdhBg+RTO0oAqLdUPyjRjBCjhedwHD2i7o6s9jzX4YXM0xpqWmrfpWtcMfquzGstR4KYguS9gdQS2YRlvE75hglERHagbok0yngma6xVvGGmDm6tWbhSB2X5sikLAp1wyouSrY+oR2AFzMxNxepImRSFOOnEjjboW2iVK8qZML8AsBw+tY7YvFWkoMG/9jwtfWlHbE1+3HvSPKZG54L8lwGeYGRNHiXVgoNyNyEUCFCgr+CU3WXPShJm6m31sU4A9VRzA==",
+    "fileName": "AVRoad_License_GAMING_PC_9712.avlic",
+    "fileContent": "{\n  \"version\": \"1.0\",\n  \"signature_algorithm\": \"RSA-SHA256\",\n  \"algorithm\": \"RSASSA-PKCS1-v1_5-SHA256\",\n  \"payload\": \"{\\\"license_id\\\":\\\"LIC-20261207020934-MYZK\\\",\\\"product\\\":\\\"AVRoad 2026 (TDT 9.1)\\\",\\\"software_code\\\":\\\"AVROAD_TDT91\\\",\\\"customer_name\\\":\\\"GAMING-PC\\\",\\\"company\\\":\\\"Cá nhân\\\",\\\"machine_name\\\":\\\"PC\\\",\\\"phone\\\":\\\"\\\",\\\"hwid\\\":\\\"AV-8D1D-CC31-62DD-9712\\\",\\\"hardware_id\\\":\\\"AV-8D1D-CC31-62DD-9712\\\",\\\"modules\\\":[\\\"ALL\\\"],\\\"license_type\\\":\\\"Permanent\\\",\\\"issued_date\\\":\\\"2026-12-07T02:09:34.162Z\\\",\\\"valid_from\\\":\\\"2026-12-07T02:09:34.162Z\\\",\\\"expiry_date\\\":\\\"9999-12-31\\\",\\\"update_expiry_date\\\":\\\"9999-12-31\\\",\\\"expiry\\\":\\\"PERPETUAL\\\",\\\"is_permanent\\\":true,\\\"max_cad_version\\\":\\\"ALL\\\",\\\"notes\\\":\\\"Full License Perpetual\\\",\\\"status\\\":\\\"active\\\"}\",\n  \"signature\": \"OFGMu8+ngpnClnXypgqjHOwJa0aC1932tlNI353JZPYW7EVor+0BW9j6wOK42+66U2i41+4E/iZ3zkQfvWdhBg+RTO0oAqLdUPyjRjBCjhedwHD2i7o6s9jzX4YXM0xpqWmrfpWtcMfquzGstR4KYguS9gdQS2YRlvE75hglERHagbok0yngma6xVvGGmDm6tWbhSB2X5sikLAp1wyouSrY+oR2AFzMxNxepImRSFOOnEjjboW2iVK8qZML8AsBw+tY7YvFWkoMG/9jwtfWlHbE1+3HvSPKZG54L8lwGeYGRNHiXVgoNyNyEUCFCgr+CU3WXPShJm6m31sU4A9VRzA==\"\n}"
+  },
+  {
+    "version": "1.0",
+    "payload": {
       "license_id": "LIC-20261109021541-V49X",
       "product": "AVRoad 2026 (TDT 9.1)",
       "software_code": "AVROAD_TDT91",
